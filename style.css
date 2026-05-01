@@ -31,3 +31,11 @@ h3{
     border: white 4px solid;
 }
   
+#btn-res{
+    display: none;
+    margin-top: 20px;
+}
+
+img{
+    margin-left: 10px;;
+}
