@@ -11,7 +11,7 @@ h1{
     font-size: 50px;
 }
 
-#btn {
+#btn, #btn-res{
    font-size: 30px;
    padding: 16px 30px;
    border: none;
